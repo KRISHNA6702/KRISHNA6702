@@ -1,281 +1,81 @@
 <div align="center">
 
-# 👋 Hi, I'm **Krishna**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:10b981&height=220&section=header&text=Krishna%20Batra&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Backend%20Developer&descAlignY=57" width="100%" alt="Krishna Batra, Full-Stack and Backend Developer"/>
 
-### Backend-Leaning Full-Stack Developer | MERN Stack | Building Real Products
-
-<br>
-
-<a href="https://github.com/KRISHNA6702">
-<img src="https://img.shields.io/badge/GITHUB-KRISHNA6702-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=1F2937"/>
-</a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F2937"/>
-</a>
-<a href="mailto:YOUR-EMAIL@example.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-0D1117?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1F2937"/>
-</a>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=KRISHNA6702&style=for-the-badge&color=10B981&label=PROFILE+VIEWS"/>
-
-<br>
-
-<img src="https://img.shields.io/github/followers/KRISHNA6702?style=for-the-badge&label=FOLLOWERS&color=059669&labelColor=1F2937"/>
-<img src="https://img.shields.io/github/stars/KRISHNA6702?style=for-the-badge&label=TOTAL%20STARS&color=10B981&labelColor=1F2937"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=620&lines=I+build+with+Node.js%2C+Express+and+MongoDB;B.Tech+IT+%40+GGSIPU%2C+class+of+2028;Open+to+fullstack+and+backend+internships" alt="What I do"/>
 
 </div>
 
----
+## 👋 About me
 
-<table>
-<tr>
+- 🎓 B.Tech Information Technology at GGSIPU, New Delhi
+- 🔭 Building full-stack apps with a backend focus
+- 🌱 Learning advanced React patterns, TypeScript and AI API integration
+- 🤝 Looking for fullstack and backend internships, especially at startups
 
-<td width="58%" valign="top">
-
-## About Me
-
-I'm a **B.Tech Information Technology student at GGSIPU, New Delhi** (Class of 2028), building backend-heavy full-stack applications with the MERN stack while sharpening my React skills.
-
-* **Building:** Backend services and full-stack apps with Node.js, Express & MongoDB
-* **Strengthening:** React & frontend fundamentals
-* **Experience:** Frontend Developer Intern at Acredge Landworks Pvt. Ltd.
-* **Currently:** Interviewing for fullstack/backend internships, especially at startups
-
-### Currently Building
-
-**Full-stack apps and backend systems that solve a real problem end-to-end** — not just CRUD demos.
-
-### Ask Me About
-
-`Node.js` `Express` `MongoDB` `JavaScript` `React` `REST APIs`
-
-### Fun Fact
-
-> My commit history has more late-night pushes than daytime ones.
-
-</td>
-
-<td width="42%" valign="middle" align="center">
-
-### Developer Mode
-
-```text
-┌───────────────────────────┐
-│                           │
-│  > Krishna.init()         │
-│                           │
-│  ✓ Node.js + Express      │
-│  ✓ MongoDB                │
-│  ✓ React (leveling up)    │
-│  ✓ Internship hunting     │
-│  ✓ Shipping projects      │
-│                           │
-│  status: open to work     │
-│                           │
-└───────────────────────────┘
-```
-
-</td>
-
-</tr>
-</table>
-
----
-
-# Tech Stack
+## 🧰 Tech stack
 
 <div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=js,html,css&theme=dark"/>
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark"/>
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark"/>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
-
+<img src="https://skillicons.dev/icons?i=js,nodejs,express,mongodb,react,tailwind,html,css,git,github,vscode,postman&perline=6" alt="JavaScript, Node.js, Express, MongoDB, React, Tailwind, HTML, CSS, Git, GitHub, VS Code, Postman"/>
 </div>
 
----
-
-# Featured Projects
+## 🚀 Featured projects
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-## [Project Name — e.g. Chess Engine]
+### 🛡️ [ISO 27001 Dashboard](https://github.com/KRISHNA6702/ISO27001-Compliance-Dashboard)
 
-**Short one-line description of what it does**
+A web dashboard for tracking ISO 27001 cybersecurity compliance.
 
-**Tech**
-
-`JavaScript` `[add stack]`
-
-**Focus**
-
-* [Key feature 1]
-* [Key feature 2]
-* [Key feature 3]
-
-<div align="center">
-
-<a href="https://github.com/KRISHNA6702/YOUR-REPO">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-10B981?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+`JavaScript`
 
 </td>
-
 <td width="50%" valign="top">
 
-## [Second Project Name]
+### 💬 [Social App](https://github.com/KRISHNA6702/nodejs-social-app)
 
-**Short one-line description of what it does**
+Sign up, post and like, with protected routes and hashed passwords.
 
-**Tech**
-
-`Node.js` `Express` `MongoDB`
-
-**Focus**
-
-* [Key feature 1]
-* [Key feature 2]
-* [Key feature 3]
-
-<div align="center">
-
-<a href="https://github.com/KRISHNA6702/YOUR-REPO">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-10B981?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+`Node.js` `Express` `MongoDB` `JWT`
 
 </td>
-
 </tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/KRISHNA6702?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=1F2937"/>
-</a>
-
-</div>
-
----
-
-# Experience
-
-<table>
 <tr>
+<td width="50%" valign="top">
 
-<td align="center" width="50%">
+### ♟️ [Real-time Chess](https://github.com/KRISHNA6702/chess.com-clone)
 
-### Frontend Developer Intern
+Live multiplayer chess with player roles. Drag-and-drop is still in progress.
 
-**Acredge Landworks Pvt. Ltd.**
-
-Worked on frontend development, contributing to real production interfaces.
-
-</td>
-
-<td align="center" width="50%">
-
-### B.Tech Information Technology
-
-**GGSIPU, New Delhi — Expected 2028**
-
-Building strong fundamentals in web development, databases, and backend systems.
+`Node.js` `Socket.io` `Chess.js`
 
 </td>
+<td width="50%" valign="top">
 
+### 🔐 [Auth System](https://github.com/KRISHNA6702/fullstack-authentication-system-)
+
+Signup, login and logout with secure password and session handling.
+
+`Express` `MongoDB` `bcrypt` `JWT`
+
+</td>
 </tr>
 </table>
 
----
+## 💼 Experience
 
-# GitHub Analytics
+**Frontend Developer Intern, Acredge Landworks** (Jun–Jul 2025)
+Redesigned 4 landing pages, cutting load time by about 30%, and built the property-listing UI on my own.
 
-<div align="center">
+**Cybersecurity Compliance Intern, PrimisPro IT Solutions**
+Worked on ISO compliance.
 
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KRISHNA6702&theme=github_dark&title_color=10B981&text_color=E5E7EB&bg_color=0D1117&border_color=059669&icon_color=10B981"
-width="96%"
-/>
-
-<br><br>
-
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KRISHNA6702&theme=github_dark&title_color=10B981&text_color=E5E7EB&bg_color=0D1117&border_color=059669&icon_color=10B981"
-width="47%"
-/>
-
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KRISHNA6702&theme=github_dark&title_color=10B981&text_color=E5E7EB&bg_color=0D1117&border_color=059669&icon_color=10B981"
-width="47%"
-/>
-
-</div>
-
----
-
-# Contribution Activity
+## 📊 Activity
 
 <div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KRISHNA6702&theme=github_dark" width="95%" alt="GitHub activity summary"/>
 
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=KRISHNA6702&bg_color=0D1117&color=10B981&line=059669&point=D1FAE5&area_color=1F2937&area=true&hide_border=true&custom_title=Krishna's%20Contribution%20Activity"
-/>
-
-</div>
-
----
-
-# What I'm Looking For
-
-<div align="center">
-
-|      Role Type      |          Stack         |         Company Type        |
-| :------------------: | :---------------------: | :--------------------------: |
-| Fullstack Internship |  Node.js / Express / MongoDB | Startups |
-| Backend Internship  |    JavaScript / React    | Fast-moving product teams |
-
-</div>
-
----
-
-# Let's Connect
-
-<div align="center">
-
-### Building something interesting? Let's talk.
-
-<br>
-
-<a href="https://github.com/KRISHNA6702">
-<img src="https://img.shields.io/badge/GitHub-KRISHNA6702-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR-EMAIL@example.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:2c5364,100:0f2027&height=110&section=footer" width="100%" alt=""/>
 </div>
