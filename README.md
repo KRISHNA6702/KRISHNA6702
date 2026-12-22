@@ -1,17 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:10b981&height=220&section=header&text=Krishna%20Batra&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Backend%20Developer&descAlignY=57" width="100%" alt="Krishna Batra, Full-Stack and Backend Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:10b981&height=220&section=header&text=Krishna%20Batra&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Cybersecurity%20%7C%20Machine%20Learning&descAlignY=57" width="100%" alt="Krishna Batra, Cybersecurity and Machine Learning"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=620&lines=I+build+with+Node.js%2C+Express+and+MongoDB;B.Tech+IT+%40+GGSIPU%2C+class+of+2028;Open+to+fullstack+and+backend+internships" alt="What I do"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=620&lines=Exploring+cybersecurity+and+machine+learning;B.Tech+IT+%40+GGSIPU%2C+class+of+2028;Open+to+cyber+and+ML+internships" alt="What I do"/>
 
 </div>
 
 ## 👋 About me
 
 - 🎓 B.Tech Information Technology at GGSIPU, New Delhi
-- 🔭 Building full-stack apps with a backend focus
-- 🌱 Learning advanced React patterns, TypeScript and AI API integration
-- 🤝 Looking for fullstack and backend internships, especially at startups
+- 🛡️ Focused on cybersecurity, with internship experience in compliance
+- 🤖 Learning machine learning, starting with a Student Performance Predictor
+- ⚙️ Backend base in Node.js, Express and MongoDB
+- 🤝 Looking for cybersecurity and ML internships
 
 ## 🧰 Tech stack
 
@@ -27,9 +28,9 @@
 
 ### 🛡️ [ISO 27001 Dashboard](https://github.com/KRISHNA6702/ISO27001-Compliance-Dashboard)
 
-A web dashboard for tracking ISO 27001 cybersecurity compliance.
+A compliance dashboard covering the 93 Annex A controls of ISO 27001, shown with sample data.
 
-`JavaScript`
+`React` `Vite` `JavaScript`
 
 </td>
 <td width="50%" valign="top">
@@ -66,11 +67,11 @@ Signup, login and logout with secure password and session handling.
 
 ## 💼 Experience
 
+**Cybersecurity Compliance Intern, PrimisPro IT Solutions** (Jul–Sep 2026)
+Worked on ISO 9001 compliance: pre-audit consultation, document verification, records validation, ISMS documents and final audit preparation.
+
 **Frontend Developer Intern, Acredge Landworks** (Jun–Jul 2025)
 Redesigned 4 landing pages, cutting load time by about 30%, and built the property-listing UI on my own.
-
-**Cybersecurity Compliance Intern, PrimisPro IT Solutions**
-Worked on ISO compliance.
 
 ## 📊 Activity
 
